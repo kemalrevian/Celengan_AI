@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+.env
+.venv/
+alembic.ini
+*.sqlite3
+
+# Node.js / React (Frontend)
+node_modules/
+dist/
+build/
+.npm/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.pnp.*
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
